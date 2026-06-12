@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(python -c \"import PIL; print\\('PIL', PIL.__version__\\)\")",
+      "PowerShell($lines = [System.IO.File]::ReadAllLines\\(\"coffee-date-questionnaire-preview-v13_2.html\"\\); for \\($i=479; $i -le 555; $i++\\) { $l = $lines[$i]; if \\($l.Length -gt 220\\) { $l = $l.Substring\\(0,220\\) + \" ...[\" + $lines[$i].Length + \" chars]\" }; Write-Output \\(\"{0}: {1}\" -f \\($i+1\\), $l\\) })",
+      "PowerShell(. \"$PWD\\\\tools\\\\load.ps1\"; $shot = [ImgOps]::Load\\(\"$PWD\\\\site_imgs\\\\home_2x.png\"\\); $crop = [ImgOps]::Crop\\($shot, 1560, 200, 2276, 1400\\); [ImgOps]::SavePng\\($crop, \"$PWD\\\\site_imgs\\\\home_2x_hero_rough.png\"\\); Write-Output \"saved\")"
+    ]
+  }
+}
